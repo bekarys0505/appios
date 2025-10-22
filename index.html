@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QAZION — Басты бет</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#00eaff">
+    <script>
+        if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("service-worker.js");
+        }
+    </script>
+
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">QAZION</div>
+    <nav class="nav-links">
+      <a href="#" class="active">Басты бет</a>
+      <a href="#">Біз туралы</a>
+      <a href="#">Қызметтер</a>
+      <a href="#">Байланыс</a>
+    </nav>
+    <button class="btn-glow" onclick="window.location='login.html'">Кіру</button>
+  </header>
+
+  <main class="hero">
+    <div class="hero-content">
+      <h1>Қош келдің, <span>QAZION</span> платформасына!</h1>
+      <p>Болашақ — цифрлық. Өз идеяңды жүзеге асыруға мүмкіндік ал!</p>
+      <div class="hero-buttons">
+        <button class="btn-neon" id="exploreBtn">Зерттеу</button>
+        <button class="btn-outline" onclick="window.location='login.html'">Тіркелу</button>
+      </div>
+    </div>
+  </main>
+    <button id="installBtn" class="btn-neon">📱 QAZION орнату</button>
+
+  <footer class="footer">
+    <p>© 2025 QAZION — Болашақ сенің қолыңда 💙</p>
+  </footer>
+</body>
+</html>
